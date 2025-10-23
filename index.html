@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandrine AGBOMEDJI - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page d'accueil -->
+    <div class="home-page" id="home">
+        <div class="home-content">
+            <h1>Sandrine AGBOMEDJI</h1>
+            <p class="subtitle">Étudiante en L3 MIAGE</p>
+            <p class="university">Université de Bordeaux</p>
+            <p></p>
+            <button class="discover-btn" onclick="showContent()">à propos de moi</button>
+        </div>
+    </div>
+
+    <!-- Navigation fixe -->
+    <nav class="fixed-nav" id="fixedNav">
+        <a href="#" class="nav-icon" onclick="scrollToSection('profile')" title="Profil">🏠</a>
+        <a href="#" class="nav-icon" onclick="scrollToSection('skills')" title="Compétences">💼</a>
+        <a href="#" class="nav-icon" onclick="scrollToSection('experience')" title="Expériences">📋</a>
+        <a href="#" class="nav-icon" onclick="scrollToSection('formation')" title="Formation">🎓</a>
+        <a href="#" class="nav-icon" onclick="scrollToSection('contact')" title="Contact">📧</a>
+    </nav>
+
+    <!-- Page de contenu -->
+    <div class="content-page" id="contentPage">
+        <div class="container">
+            <!-- Profil -->
+            <section id="profile">
+                <div class="section-header">
+                    <h2>Profil</h2>
+                </div>
+                <div class="profile-section">
+                    <div class="profile-card">
+                        <div class="profile-img">👩‍💻</div>
+                        <h3>Sandrine AGBOMEDJI</h3>
+                        <p>Étudiante MIAGE</p>
+                        <div class="contact-info">
+                            <div class="contact-item">📞 06 22 17 54 32</div>
+                            <div class="contact-item">📧 lagbomedji04@gmail.com</div>
+                            <div class="contact-item">📍 33600 Pessac</div>
+                            <div class="contact-item">🇫🇷 Français (Bilingue)</div>
+                            <div class="contact-item">🇬🇧 Anglais (Courant)</div>
+                            <div class="contact-item">🗣️ Ewé (Afrikan)</div>
+                        </div>
+                    </div>
+                    <div class="profile-text">
+                        <p>Étudiante en Licence 3 MIAGE à l'Université de Bordeaux, je suis passionnée par les réseaux et les télécommunications. Rigoureuse et curieuse, je m'intéresse également aux enjeux financiers des entreprises.</p>
+                                               
+                        <p>Sportive assidue et lectrice de développement personnel, je cultive au quotidien cette philosophie : « Qu'as-tu que tu n'aies reçu ? » - une maxime qui guide mon approche du travail et du partage des connaissances.</p>
+                        
+                        <p><strong>Soft Skills :</strong> Autonome • Sérieuse • Esprit d'initiative • Sens du travail en équipe</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Compétences -->
+            <section id="skills">
+                <div class="section-header">
+                    <h2>Compétences</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>🌐 Réseaux & Systèmes</h3>
+                        <ul>
+                            <li>Cisco Packet Tracer</li>
+                            <li>VMware & VirtualBox</li>
+                            <li>Maîtrise Linux</li>
+                            <li>Windows Server (AD DS, LDAP, GPO)</li>
+                            <li>Administration réseaux</li>
+                            <li>Cybersécurité</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>🛠️ Outils de Gestion</h3>
+                        <ul>
+                            <li>GLPI (Gestion de parc)</li>
+                            <li>Zoho CRM</li>
+                            <li>GitHub</li>
+                            <li>PuTTY</li>
+                            <li>3CX (Téléphonie IP)</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>📚 MIAGE</h3>
+                        <ul>
+                            <li>Stratégie des organisations</li>
+                            <li>Finance</li>
+                            <li>Conception des SI</li>
+                            <li>Gestion de projet</li>
+                            <li>Management</li>
+                        </ul>
+                    </div>
+            </section>
+
+           
+            <!-- ========== SECTION EXPÉRIENCES PROFESSIONNELLES ========== -->
+<section id="experience">
+    <div class="section-header">
+        <h2>Expériences Professionnelles</h2>
+    </div>
+    <div class="timeline">
+        <!-- Expérience 1 : Ceffage -->
+        <div class="timeline-item">
+            <div class="timeline-left">
+                <h3>Technicienne support informatique</h3>
+                <p class="subtitle-exp">(stage)</p>
+                <p class="date">2025</p>
+            </div>
+            <div class="timeline-center">
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-right">
+                <h4>Ceffage, Paris</h4>
+                <p class="duration">5 semaines</p>
+                <ul>
+                    <li>Configuration et gestion de la téléphonie IP (3CX) : création de comptes utilisateurs, paramétrage des lignes et suivi des appels</li>
+                    <li>Administration des comptes et support technique via Zoho CRM</li>
+                    <li>Déploiement, maintenance et supervision du parc informatique (PC, imprimantes, équipements réseau) via GLPI</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Expérience 2 : IFIDE Sup-Formation -->
+        <div class="timeline-item">
+            <div class="timeline-left">
+                <h3>Technicienne réseaux</h3>
+                <p class="subtitle-exp">(stage)</p>
+                <p class="date">2024</p>
+            </div>
+            <div class="timeline-center">
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-right">
+                <h4>IFIDE Sup-Formation, Strasbourg</h4>
+                <p class="duration">5 semaines</p>
+                <ul>
+                    <li>Audit de câblage réseau (Ethernet) : vérification des capacités, conformité et optimisation des installations</li>
+                    <li>Participation à la mise en place et au suivi de réseaux informatiques (switchs, routeurs, bornes Wi-Fi)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Expérience 3 : Regards Solidaires -->
+        <div class="timeline-item">
+            <div class="timeline-left">
+                <h3>Animatrice de site</h3>
+                <p class="subtitle-exp">(bénévolat)</p>
+                <p class="date">2024</p>
+            </div>
+            <div class="timeline-center">
+                <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-right">
+                <h4>Regards Solidaires, Strasbourg</h4>
+                <p class="duration">Mission bénévole</p>
+                <ul>
+                    <li>Publication de contenus web</li>
+                    <li>Gestion de la plateforme LinkedIn de l'association</li>
+                    <li>Animation communautaire</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+            <!-- ========== SECTION FORMATION ========== -->
+            <section id="formation">
+                <div class="section-header">
+                    <h2>Formation</h2>
+                </div>
+                <div class="timeline">
+                    <!-- Formation 1 : L3 MIAGE -->
+                    <div class="timeline-item">
+                        <div class="timeline-left">
+                            <h3>L3 MIAGE</h3>
+                            <p class="date">2025 - 2026</p>
+                        </div>
+                        <div class="timeline-center">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-right">
+                            <h4>Université de Bordeaux (33)</h4>
+                            <p>Stratégie des organisations</p>
+                            <p>Finance d'entreprise et comptabilité</p>
+                            <p>Conception des systèmes d'information</p>
+                        </div>
+                    </div>
+
+                    <!-- Formation 2 : BTS SIO -->
+                    <div class="timeline-item">
+                        <div class="timeline-left">
+                            <h3>BTS SIO (option SISR)</h3>
+                            <p class="date">2023 - 2025</p>
+                        </div>
+                        <div class="timeline-center">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-right">
+                            <h4>Aurlom Education, Paris (75)</h4>
+                            <p>Administration des systèmes et des réseaux</p>
+                            <p>Cybersécurité des services informatiques</p>
+                        </div>
+                    </div>
+
+                    <!-- Formation 3 : Baccalauréat -->
+                    <div class="timeline-item">
+                        <div class="timeline-left">
+                            <h3>Baccalauréat Général</h3>
+                            <p class="date">2021 - 2022</p>
+                        </div>
+                        <div class="timeline-center">
+                            <div class="timeline-dot"></div>
+                        </div>
+                        <div class="timeline-right">
+                            <h4>Lycée de Tokoin 1, Lomé (Togo)</h4>
+                            <p>Spécialités : Maths • Physique • SVT</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+          
+
+            <!-- Contact -->
+            <section id="contact">
+                <div class="section-header">
+                    <h2>Contact</h2>
+                </div>
+                <div class="contact-section">
+                    <form class="contact-form" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Envoyer le message</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        function showContent() {
+            document.getElementById('home').style.display = 'none';
+            document.getElementById('contentPage').classList.add('active');
+            document.getElementById('fixedNav').classList.add('active');
+        }
+
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        function handleSubmit(event) {
+            event.preventDefault();
+            alert('Merci pour votre message ! Je vous répondrai dans les plus brefs délais.');
+            event.target.reset();
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+            });
+        });
+
+        // Animation au scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        setTimeout(() => {
+            document.querySelectorAll('.skill-card, .timeline-item, .formation-card').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'opacity 0.6s, transform 0.6s';
+                observer.observe(el);
+            });
+        }, 100);
+    </script>
+</body>
+</html>
